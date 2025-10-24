@@ -1,0 +1,52 @@
+# ------------------------------
+# WordPress Team Project .gitignore
+# ------------------------------
+
+# Ignore WordPress core
+wp-admin/
+wp-includes/
+wp-*.php
+index.php
+readme.html
+license.txt
+xmlrpc.php
+
+# Ignore local config
+wp-config.php
+wp-config-sample.php
+.htaccess
+
+# Ignore uploads (prevent large files)
+wp-content/uploads/
+
+# Ignore caches and transient files
+wp-content/cache/
+wp-content/advanced-cache.php
+
+# Allow only project theme(s)
+!wp-content/themes/
+wp-content/themes/*
+
+# Allow only custom plugins
+!wp-content/plugins/
+wp-content/plugins/*
+# If no custom plugin, you can remove the three plugin whitelist lines.
+
+# Ignore OS and editor files
+.DS_Store
+Thumbs.db
+
+# Ignore logs and db exports
+*.log
+*.sql
+*.sql.gz
+
+# Environment and dependency folders
+.env
+node_modules/
+vendor/
+
+# Archives and backups
+*.zip
+*.tar.gz
+*.rar
